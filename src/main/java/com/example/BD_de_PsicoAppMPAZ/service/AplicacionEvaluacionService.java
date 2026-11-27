@@ -29,7 +29,9 @@ public class AplicacionEvaluacionService {
     }
 
     public AplicacionEvaluacion crearAplicacion(AplicacionEvaluacion aplicacion) {
-        aplicacion.setEstado("PENDIENTE");
+        if (aplicacion.getEstado() == null || aplicacion.getEstado().isBlank()) {
+            aplicacion.setEstado("PENDIENTE");
+        }
         return aplicacionRepository.save(aplicacion);
     }
 
