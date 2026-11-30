@@ -39,4 +39,18 @@ public class CuestionarioController {
         cuestionarioService.eliminar(id);
         return ResponseEntity.noContent().build();
     }
+
+
+    @PutMapping("/{id}")
+    public ResponseEntity<Cuestionario> actualizarCuestionario(
+            @PathVariable Long id,
+            @RequestBody Cuestionario cuestionario
+    ) {
+        return cuestionarioService.obtenerPorId(id)
+                .map(existente -> {
+                    cuestionario.setId(id);
+                    return ResponseEntity.ok(cuestionarioService.guardar(cuestionario));
+                })
+                .orElse(ResponseEntity.notFound().build());
+    }
 }
