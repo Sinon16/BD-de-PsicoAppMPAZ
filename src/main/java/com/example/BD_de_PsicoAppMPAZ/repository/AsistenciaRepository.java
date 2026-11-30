@@ -11,5 +11,5 @@ import java.util.List;
 public interface AsistenciaRepository extends JpaRepository<Asistencia, Long> {
     List<Asistencia> findByFecha(LocalDate fecha);
     List<Asistencia> findByEstudianteId(Long estudianteId);
-    List<Asistencia> findByFechaAndEstudianteCurso(LocalDate fecha, String curso);
+    List<Asistencia> findByFechaAndEstudianteCursoNombre(LocalDate fecha, String curso);
 }

@@ -62,4 +62,8 @@ public class AplicacionEvaluacionService {
         }
         throw new RuntimeException("Aplicación no encontrada con ID: " + idAplicacion);
     }
+
+    public AplicacionEvaluacion guardar(AplicacionEvaluacion aplicacion) {
+    return aplicacionRepository.save(aplicacion);
+}
 }

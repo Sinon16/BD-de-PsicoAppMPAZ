@@ -23,7 +23,7 @@ public class EstudianteService {
     }
 
     public List<Estudiante> obtenerPorCurso(String curso) {
-        return estudianteRepository.findByCurso(curso);
+        return estudianteRepository.findByCursoNombre(curso);
     }
 
     public Estudiante guardar(Estudiante estudiante) {

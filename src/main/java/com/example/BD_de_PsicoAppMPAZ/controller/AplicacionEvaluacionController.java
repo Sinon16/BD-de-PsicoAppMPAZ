@@ -73,7 +73,7 @@ public class AplicacionEvaluacionController {
         app.setFechaFinalizacion(LocalDateTime.now());
         app.setEstado("COMPLETADA");
         
-        return ResponseEntity.ok(aplicacionService.crearAplicacion(app));
+        return ResponseEntity.ok(aplicacionService.guardar(app));
     }
 
     @PutMapping("/feedback/{id}")

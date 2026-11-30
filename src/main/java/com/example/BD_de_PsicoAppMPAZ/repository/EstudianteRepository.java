@@ -8,6 +8,6 @@ import java.util.List;
 
 @Repository
 public interface EstudianteRepository extends JpaRepository<Estudiante, Long> {
-    List<Estudiante> findByCurso(String curso);
+    List<Estudiante> findByCursoNombre(String curso);
     List<Estudiante> findByEsTemporal(Boolean esTemporal);
 }

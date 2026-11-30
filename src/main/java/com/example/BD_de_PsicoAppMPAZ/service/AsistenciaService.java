@@ -19,7 +19,7 @@ public class AsistenciaService {
     }
 
     public List<Asistencia> obtenerPorFechaYCurso(LocalDate fecha, String curso) {
-        return asistenciaRepository.findByFechaAndEstudianteCurso(fecha, curso);
+        return asistenciaRepository.findByFechaAndEstudianteCursoNombre(fecha, curso);
     }
 
     public List<Asistencia> registrarAsistencias(List<Asistencia> asistencias) {
